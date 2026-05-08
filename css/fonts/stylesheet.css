@@ -1,0 +1,33 @@
+@font-face {
+  font-family: "Gill Sans";
+  src: url("GillSans-Bold.woff2") format("woff2"),
+    url("GillSans-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Georgia";
+  src: url("Georgia.woff2") format("woff2"), url("Georgia.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Georgia";
+  src: url("Georgia-Bold.woff2") format("woff2"),
+    url("Georgia-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gill Sans";
+  src: url("GillSans-Medium.woff2") format("woff2"),
+    url("GillSans-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
